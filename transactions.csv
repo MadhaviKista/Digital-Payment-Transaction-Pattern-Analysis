@@ -1,0 +1,11 @@
+Transaction_ID,Payment_Method,Amount,Transaction_Status,Transaction_Date
+T001,UPI,500,Success,2026-01-01
+T002,Card,1200,Success,2026-01-02
+T003,Wallet,300,Failed,2026-01-03
+T004,UPI,750,Success,2026-01-04
+T005,NetBanking,2000,Success,2026-01-05
+T006,Card,450,Failed,2026-01-06
+T007,UPI,900,Success,2026-01-07
+T008,Wallet,250,Success,2026-01-08
+T009,NetBanking,1500,Failed,2026-01-09
+T010,UPI,600,Success,2026-01-10
