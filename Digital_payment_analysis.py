@@ -3,8 +3,7 @@ import pandas as pd
 import os
 
 BASE_DIR  = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA_PATH = os.path.join(BASE_DIR, 'data', 'transactions.csv')
-
+DATA_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'transactions.csv')
 # ── Load CSV into in-memory SQLite ────────────────────────────────────────────
 df = pd.read_csv(DATA_PATH)
 conn = sqlite3.connect(':memory:')
